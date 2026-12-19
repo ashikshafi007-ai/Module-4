@@ -23,10 +23,7 @@ except IndexError:
 
 ## Output
 
-
-```text
-You're out of list range
-```
+![Output](./outputs/exception_index_error.png)
 
 ## Result
 

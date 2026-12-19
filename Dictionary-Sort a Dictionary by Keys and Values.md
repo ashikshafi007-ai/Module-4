@@ -49,12 +49,7 @@ print("Sorted by values:", sorted_by_values)
 
 ## Sample Output
 
-
-```text
-Original dictionary: {'cherry': 'crimson', 'apple': 'red', 'banana': 'yellow', 'date': 'brown'}
-Sorted by keys: {'apple': 'red', 'banana': 'yellow', 'cherry': 'crimson', 'date': 'brown'}
-Sorted by values: {'date': 'brown', 'cherry': 'crimson', 'apple': 'red', 'banana': 'yellow'}
-```
+![Output](./outputs/sort_dictionary.png)
 
 ## Result
 

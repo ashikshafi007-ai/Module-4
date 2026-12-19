@@ -25,23 +25,9 @@ print("Number of lines not starting with 'T':", count)
 
 ## Output
 
+Input file: [`story.txt`](./story.txt)
 
-Given `story.txt`:
-
-```text
-The quick brown fox jumps over the lazy dog.
-A boy is playing there.
-There is a playground.
-An aeroplane is in the sky.
-The sky is pink.
-Alphabets and numbers are allowed in the password.
-```
-
-Program output:
-
-```text
-Number of lines not starting with 'T': 3
-```
+![Output](./outputs/file_count_lines.png)
 
 ## Result
 

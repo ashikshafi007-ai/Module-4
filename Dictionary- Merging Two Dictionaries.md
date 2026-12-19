@@ -24,10 +24,7 @@ print("Merged dictionary:", merged_dict)
 
 ## Output
 
-
-```text
-Merged dictionary: {'a': 1, 'b': 3, 'c': 4}
-```
+![Output](./outputs/merge_dictionaries.png)
 
 ## Result
 
